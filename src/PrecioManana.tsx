@@ -309,7 +309,7 @@ const EscenaCafe: React.FC<{t: number}> = ({t}) => (
       <text x={770} y={440} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={52} fill={BLANCO}>MENÚ</text>
       <text x={600} y={520} fontFamily="Montserrat" fontWeight={800} fontSize={44} fill={BLANCO}>Café</text>
       <text x={940} y={520} textAnchor="end" fontFamily="JetBrains Mono" fontWeight={800} fontSize={44} fill={VERDE}>4 min</text>
-      <text x={600} y={585} fontFamily="Montserrat" fontWeight={800} fontSize={44} fill={BLANCO}>Medialuna</text>
+      <text x={600} y={585} fontFamily="Montserrat" fontWeight={800} fontSize={40} fill={BLANCO}>Factura</text>
       <text x={940} y={585} textAnchor="end" fontFamily="JetBrains Mono" fontWeight={800} fontSize={44} fill={VERDE}>6 min</text>
       <rect x={520} y={SUELO - 230} width={620} height={230} fill="#8b5e3c" stroke={NEGRO} strokeWidth={TRAZO} />
       <rect x={760} y={SUELO - 400} width={140} height={170} rx={12} fill="#aab8c2" stroke={NEGRO} strokeWidth={TRAZO} />
@@ -496,7 +496,7 @@ const EscenaHoy: React.FC<{t: number}> = ({t}) => {
       </svg>
       <Muneco x={330} y={SUELO + 20} escala={1.2} ropa="#4f86c6" pelo="corto" emocion={t > T.leccion + 3 ? 'sorpresa' : 'neutral'} pose="paga" />
       {items.map((it, k) => (
-        <Cartel key={it.txt} x={770} y={520 + k * 150} desde={T.leccion + 0.6 + k * 0.6} tam={48} giro={k % 2 ? 3 : -3}>
+        <Cartel key={it.txt} x={690} y={520 + k * 150} desde={T.leccion + 0.6 + k * 0.6} tam={48} giro={k % 2 ? 3 : -3}>
           {it.txt} = <span style={{color: ROJO}}>{it.h}</span>
         </Cartel>
       ))}

@@ -19,6 +19,7 @@
   "homepage": "https://github.com/Jsshinra/si#readme",
   "dependencies": {
     "@fontsource/caveat": "^5.1.0",
+    "@fontsource/montserrat": "^5.1.0",
     "@fontsource/permanent-marker": "^5.1.0",
     "@fontsource/special-elite": "^5.1.0",
     "@remotion/cli": "^4.0.542",
